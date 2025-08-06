@@ -1,0 +1,11 @@
+{
+    "name": "InvitationService",
+    "alias": "invitationservice",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\InvitationService\\Providers\\InvitationServiceServiceProvider"
+    ],
+    "files": []
+}
